@@ -15,7 +15,7 @@ Full Stack & AI Engineer in Paris. For eight years I have built web platforms en
 
 I design the system before I write the code, and I ship the whole thing: schema, API, UI, infrastructure, release.
 
-- **Now:** Team Lead at [Turing](https://www.turing.com/), leading a remote team that builds LLM-powered features for a US client.
+- **Now:** Team Lead at [Turing](https://www.turing.com/), leading a remote team that builds LLM-powered features.
 - **Before:** CTO at [Maxify](https://maxify.co/), where the platform grew from 4 to 230 customers and 3M emails a month on the same architecture.
 - **Where:** Remote, with teams across Europe and North America.
 
